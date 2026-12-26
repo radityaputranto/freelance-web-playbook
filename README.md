@@ -4,6 +4,8 @@ Panduan dan template berbahasa Indonesia untuk mengelola proyek landing page dan
 
 **Ada calon klien baru?** Buka [brief dan spesifikasi website](docs/02-spesifikasi-website.md). Mulai dengan tiga pertanyaan. Siapa pengunjungnya? Apa yang perlu mereka lihat? Tindakan apa yang harus mudah dilakukan?
 
+**Contoh terisi** — [Studio Sela Interior](examples/README.md) mengikuti satu proyek landing page dari brief hingga pelunasan dan garansi.
+
 ## Peta dokumen
 
 | Tahap | Dokumen | Hasil yang diharapkan |
