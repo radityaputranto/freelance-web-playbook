@@ -1,10 +1,7 @@
-<div align="center">
+![Infinitry Teknik Solusindo](kop-infinitry.svg)
 
-**🔴 [NAMA USAHA / NAMA FREELANCER]**<br>
 🔴 [Alamat lengkap, kota, kode pos]<br>
 Telp. 🔴 [nomor]   •   Email 🔴 [alamat email]   •   Website 🔴 [domain]
-
-</div>
 
 ---
 
@@ -43,7 +40,7 @@ Hormat kami,
 🔴 [Kota], 🔴 [tanggal penandatanganan]
 
 | Menyetujui, Klien | Mengajukan, Penyedia |
-| --- | --- |
+| :---: | :---: |
 | <br><br><br><br> | <br><br><br><br> |
-| 🔴 [Nama lengkap klien] | 🔴 [Nama lengkap penyedia] |
+| 🔴 [Nama lengkap klien] | 🔴 [Nama wakil penyedia] |
 | 🔴 [Jabatan] | 🔴 [Jabatan atau profesi] |

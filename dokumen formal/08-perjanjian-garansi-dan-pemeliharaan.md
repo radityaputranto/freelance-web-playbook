@@ -1,10 +1,7 @@
-<div align="center">
+![Infinitry Teknik Solusindo](kop-infinitry.svg)
 
-**🔴 [NAMA USAHA / NAMA FREELANCER]**<br>
 🔴 [Alamat lengkap, kota, kode pos]<br>
 Telp. 🔴 [nomor]   •   Email 🔴 [alamat email]   •   Website 🔴 [domain]
-
-</div>
 
 ---
 
@@ -16,7 +13,7 @@ Pada hari 🔴 [hari], tanggal 🔴 [tanggal, bulan, tahun], di 🔴 [kota], yan
 
 1. 🔴 [Nama wakil klien], 🔴 [jabatan], bertindak untuk 🔴 [nama klien], beralamat di 🔴 [alamat klien], selanjutnya disebut PIHAK PERTAMA.
 
-2. 🔴 [Nama penyedia], 🔴 [jabatan atau profesi], bertindak untuk 🔴 [diri sendiri atau nama usaha], beralamat di 🔴 [alamat penyedia], selanjutnya disebut PIHAK KEDUA.
+2. 🔴 [Nama wakil penyedia], 🔴 [jabatan atau profesi], bertindak untuk **Infinitry Teknik Solusindo**, beralamat di 🔴 [alamat penyedia], selanjutnya disebut PIHAK KEDUA.
 
 Berdasarkan SPK 🔴 [nomor] dan BAST 🔴 [nomor], para pihak menyepakati dukungan untuk 🔴 [nama website dan domain] sesuai ketentuan berikut.
 
@@ -43,7 +40,7 @@ PIHAK PERTAMA menyertakan URL, waktu dan bukti gangguan. PIHAK KEDUA menyampaika
 🔴 [Kota], 🔴 [tanggal penandatanganan]
 
 | PIHAK PERTAMA  /  KLIEN | PIHAK KEDUA  /  PENYEDIA |
-| --- | --- |
+| :---: | :---: |
 | <br><br><br><br> | <br><br><br><br> |
-| 🔴 [Nama lengkap klien] | 🔴 [Nama lengkap penyedia] |
+| 🔴 [Nama lengkap klien] | 🔴 [Nama wakil penyedia] |
 | 🔴 [Jabatan] | 🔴 [Jabatan atau profesi] |
