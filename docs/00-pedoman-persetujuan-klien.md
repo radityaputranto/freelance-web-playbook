@@ -4,29 +4,35 @@
 
 Gunakan pedoman ini untuk menentukan apa yang perlu disetujui, siapa yang menandatangani dan kapan pekerjaan bisa dilanjutkan. Lima dokumen cukup untuk alur standar. Tambahkan surat perubahan jika lingkup berubah.
 
-[Alur persetujuan](#alur-persetujuan) · [12 persetujuan](#siapa-yang-menandatangani) · [6 dokumen formal](#enam-dokumen-formal) · [Catatan keputusan](#catatan-keputusan)
+[Alur Penandatanganan Dokumen](#alur-penandatanganan-dokumen) · [12 persetujuan](#siapa-yang-menandatangani) · [6 dokumen formal](#enam-dokumen-formal) · [Catatan keputusan](#catatan-keputusan)
 
-## Alur persetujuan
+## Alur Penandatanganan Dokumen
+
+**Hijau** menunjukkan tanda tangan klien dan freelancer. **Biru** menunjukkan persetujuan klien saja. Tahap tanpa warna khusus memberi konteks waktu penandatanganan.
 
 ```mermaid
 flowchart TD
-    A[Konsultasi klien] --> B[Penawaran harga]
-    B --> C[SPK dan NDA bila perlu]
-    C --> D[Pembayaran uang muka]
-    D --> E[Persetujuan kebutuhan dan lingkup]
-    E --> F[Persetujuan konten dan aset]
-    F --> G[Persetujuan desain]
+    A[Konsultasi klien] --> B["Penawaran harga · Keduanya"]
+    B --> C["SPK dan NDA bila perlu · Keduanya"]
+    C --> D[Pembayaran DP]
+    D --> E["Persetujuan kebutuhan dan lingkup · Keduanya"]
+    E --> F["Persetujuan konten dan aset · Klien"]
+    F --> G["Persetujuan desain · Klien"]
     G --> H[Pengembangan]
     H --> I{Ada perubahan lingkup?}
-    I -->|Ya| J[Persetujuan perubahan pekerjaan]
+    I -->|Ya| J["Surat persetujuan perubahan · Keduanya"]
     J --> H
-    I -->|Tidak| K[Persetujuan UAT]
+    I -->|Tidak| K["Persetujuan UAT · Keduanya"]
     K --> L[Pelunasan]
-    L --> M[Izin tayang]
+    L --> M["Izin tayang · Klien"]
     M --> N[Publikasi website]
-    N --> O[Berita acara serah terima]
-    O --> P[Garansi dan pemeliharaan]
-    O --> Q[Izin portofolio opsional]
+    N --> O["Berita acara serah terima · Keduanya"]
+    O --> P["Garansi dan pemeliharaan · Keduanya"]
+    O --> Q["Izin portofolio opsional · Klien"]
+    classDef bersama fill:#def4ed,stroke:#197361,color:#123830
+    classDef klien fill:#e1eeff,stroke:#3266aa,color:#123460
+    class B,C,E,J,K,O,P bersama
+    class F,G,M,Q klien
 ```
 
 Urutan pembayaran mengikuti SPK. Jika klien menolak tambahan, lanjutkan lingkup terakhir yang disetujui. Jika pengujian gagal, perbaiki dan uji ulang sebelum meminta izin tayang.
