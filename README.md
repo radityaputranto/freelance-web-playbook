@@ -10,6 +10,7 @@ Panduan dan template berbahasa Indonesia untuk mengelola proyek landing page dan
 
 | Tahap | Dokumen | Hasil yang diharapkan |
 | --- | --- | --- |
+| 00 | [Pedoman Persetujuan Klien dan Tanda Tangan](docs/00-pedoman-persetujuan-klien.md) | Alur, penandatangan dan enam dokumen formal |
 | 01 | [Profil, Portofolio dan Paket Layanan](docs/01-profil-layanan.md) | Paket yang sesuai kebutuhan klien |
 | 02 | [Kebutuhan Klien dan Spesifikasi Website](docs/02-spesifikasi-website.md) | Jumlah halaman, urutan konten, alur dan kriteria penerimaan |
 | 03 | [Proposal, Harga dan Perjanjian](docs/03-proposal-perjanjian.md) | Lingkup, harga, pembayaran dan tanggung jawab |
