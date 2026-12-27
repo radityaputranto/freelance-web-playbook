@@ -1,4 +1,4 @@
-![Infinitry Teknik Solusindo](kop-infinitry.svg)
+![Infinity Teknik Solusindo](kop-infinity.svg)
 
 🔴 [Alamat lengkap, kota, kode pos]<br>
 Telp. 🔴 [nomor]   •   Email 🔴 [alamat email]   •   Website 🔴 [domain]
@@ -13,7 +13,7 @@ Pada hari 🔴 [hari], tanggal 🔴 [tanggal, bulan, tahun], di 🔴 [kota], yan
 
 1. 🔴 [Nama wakil klien], 🔴 [jabatan], bertindak untuk 🔴 [nama klien], beralamat di 🔴 [alamat klien], selanjutnya disebut PIHAK PERTAMA.
 
-2. 🔴 [Nama wakil penyedia], 🔴 [jabatan atau profesi], bertindak untuk **Infinitry Teknik Solusindo**, beralamat di 🔴 [alamat penyedia], selanjutnya disebut PIHAK KEDUA.
+2. 🔴 [Nama wakil penyedia], 🔴 [jabatan atau profesi], bertindak untuk **Infinity Teknik Solusindo**, beralamat di 🔴 [alamat penyedia], selanjutnya disebut PIHAK KEDUA.
 
 Berdasarkan SPK 🔴 [nomor] dan BAST 🔴 [nomor], para pihak menyepakati dukungan untuk 🔴 [nama website dan domain] sesuai ketentuan berikut.
 

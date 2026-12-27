@@ -1,4 +1,4 @@
-![Infinitry Teknik Solusindo](kop-infinitry.svg)
+![Infinity Teknik Solusindo](kop-infinity.svg)
 
 🔴 [Alamat lengkap, kota, kode pos]<br>
 Telp. 🔴 [nomor]   •   Email 🔴 [alamat email]   •   Website 🔴 [domain]
@@ -13,7 +13,7 @@ Pada hari 🔴 [hari], tanggal 🔴 [tanggal, bulan, tahun], di 🔴 [kota], yan
 
 1. 🔴 [Nama wakil klien], 🔴 [jabatan], bertindak untuk 🔴 [nama klien], beralamat di 🔴 [alamat klien], selanjutnya disebut PIHAK PERTAMA.
 
-2. 🔴 [Nama wakil penyedia], 🔴 [jabatan atau profesi], bertindak untuk **Infinitry Teknik Solusindo**, beralamat di 🔴 [alamat penyedia], selanjutnya disebut PIHAK KEDUA.
+2. 🔴 [Nama wakil penyedia], 🔴 [jabatan atau profesi], bertindak untuk **Infinity Teknik Solusindo**, beralamat di 🔴 [alamat penyedia], selanjutnya disebut PIHAK KEDUA.
 
 Mengacu pada SPK 🔴 [nomor], hasil uji 🔴 [nomor] dan izin tayang 🔴 [tanggal, jika berlaku], PIHAK KEDUA menyerahkan kepada PIHAK PERTAMA hasil pekerjaan website 🔴 [nama proyek] dengan rincian berikut.
 

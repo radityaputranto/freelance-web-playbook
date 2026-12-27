@@ -1,4 +1,4 @@
-![Infinitry Teknik Solusindo](kop-infinitry.svg)
+![Infinity Teknik Solusindo](kop-infinity.svg)
 
 🔴 [Alamat lengkap, kota, kode pos]<br>
 Telp. 🔴 [nomor]   •   Email 🔴 [alamat email]   •   Website 🔴 [domain]
