@@ -6,6 +6,8 @@ Panduan dan template berbahasa Indonesia untuk mengelola proyek landing page dan
 
 **Contoh terisi** — [Studio Sela Interior](examples/README.md) mengikuti satu proyek landing page dari brief hingga pelunasan dan garansi.
 
+**Surat untuk ditandatangani** — [Delapan template dokumen formal](dokumen%20formal/README.md) dari penawaran sampai serah terima.
+
 ## Peta dokumen
 
 | Tahap | Dokumen | Hasil yang diharapkan |

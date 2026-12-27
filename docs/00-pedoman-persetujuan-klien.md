@@ -56,6 +56,8 @@ Urutan pembayaran mengikuti SPK. Jika klien menolak tambahan, lanjutkan lingkup 
 | Garansi dan pemeliharaan | Keduanya | Kondisional | Cakupan, durasi, biaya dan waktu respons |
 | Izin portofolio | Klien | Disarankan | Materi dan kanal publikasi yang diizinkan |
 
+[Buka delapan template surat untuk kedua pihak](../dokumen%20formal/README.md). NDA dan perjanjian garansi serta pemeliharaan tersedia terpisah untuk proyek yang membutuhkannya.
+
 ## Enam dokumen formal
 
 Nomor surat di bawah berbeda dari nomor template. Kolom terakhir mengarah ke bahan penyusunnya.
