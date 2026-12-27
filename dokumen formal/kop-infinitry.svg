@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 100" width="940" height="100" role="img" aria-labelledby="brand">
   <title id="brand">Infinitry Teknik Solusindo</title>
   <rect width="940" height="100" fill="#fff"/>
-  <text x="22" y="64" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="46" letter-spacing="-1.5" fill="#006666">Infinitry<tspan dx="12" font-size="33" letter-spacing="-0.8" fill="#0d243d">Teknik Solusindo</tspan></text>
-  <path d="M0 97H940" stroke="#006666" stroke-width="5"/>
+  <text x="22" y="64" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="46" letter-spacing="-1.5" fill="#1d4ed8">Infinitry<tspan dx="12" font-size="33" letter-spacing="-0.8" fill="#0d243d">Teknik Solusindo</tspan></text>
+  <path d="M0 97H940" stroke="#1d4ed8" stroke-width="5"/>
 </svg>
